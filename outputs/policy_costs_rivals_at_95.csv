@@ -1,0 +1,6 @@
+policy,tuned_setting,fill_rate,stockout_rate,orders_per_year,avg_stock_cost,stock_turns,lost_margin,ordering_cost,holding_cost,total_cost
+"Weekly top-up, fixed weeks of cover",5.5,0.9315,0.1077,8691.4286,60720.021,22.2704,122182.7905,43457.1429,15180.0052,180819.9386
+"Monthly-size orders, fixed weeks of cover",4.0,0.9255,0.0983,2340.0,83112.2095,16.1878,129038.0495,11700.0,20778.0524,161516.1019
+"Weekly top-up, ML forecast (version 1)",1.2,0.9515,0.0608,8003.0476,58102.9745,24.1846,69249.1181,40015.2381,14525.7436,123790.0998
+"Cost-based, simple forecast",,0.9914,0.0047,2139.4286,152658.1269,9.5961,9514.9352,10697.1429,38164.5317,58376.6098
+"Cost-based, ML forecast",,0.9927,0.005,2154.2857,152694.6862,9.6074,7451.1914,10771.4286,38173.6715,56396.2915

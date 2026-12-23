@@ -14,5 +14,8 @@
   "products_established": 952,
   "products_modelled": 200,
   "revenue_share_of_modelled": 0.41519944528628017,
+  "bulk_orders": 1888,
+  "bulk_share_of_orders": 0.007667285301797833,
+  "bulk_share_of_units": 0.17522521045637157,
   "modelled_products_with_no_sales_in_last_8_weeks": 4
 }

@@ -1,7 +1,8 @@
 """Rolling weekly forecasts for the next 4 weeks: simple baselines vs one global ML model.
 
 Every forecast made at week `o` uses data from weeks before `o` only.
-The method is chosen on the validation weeks; the test weeks are scored afterwards.
+Bulk orders are taken out first: they are planned separately (see prepare.bulk_units).
+The best simple method and best ML model are the ones with the lowest validation error.
 
 Usage: python forecast.py <project_dir>
 """
@@ -11,7 +12,7 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-WORKERS = max(1, min(6, (os.cpu_count() or 2) // 2))
+WORKERS = max(1, min(8, (os.cpu_count() or 2) // 2))
 os.environ.setdefault("OMP_NUM_THREADS", "2")  # each worker process uses two threads
 
 import numpy as np
@@ -20,9 +21,10 @@ from sklearn.ensemble import HistGradientBoostingRegressor
 
 HORIZON = 4
 LEAD_PLUS_REVIEW = 3  # weeks covered by each order; used for the headline error
-VALIDATION_WEEKS, TEST_WEEKS = 12, 24
+TEST_WEEKS = 24
+VALIDATION_START = 53  # first week with a full year of history
 MIN_HISTORY = 13
-FIRST_ORIGIN = 53  # earliest forecast kept; early ones only calibrate safety stock
+FIRST_ORIGIN = 36  # forecasts before validation only calibrate safety stock
 
 
 def baselines(Y, o):
@@ -33,7 +35,7 @@ def baselines(Y, o):
         "Same as last week": flat(hist[-1]),
         "4-week average": flat(hist[-4:].mean(axis=0)),
         "13-week average": flat(hist[-13:].mean(axis=0)),
-        "Same week last year": Y[o - 52:o - 52 + HORIZON].copy(),
+        "Same week last year": Y[o - 52:o - 52 + HORIZON].copy() if o >= 52 else np.full((HORIZON, Y.shape[1]), np.nan),
     }
     for alpha in (0.1, 0.2, 0.3):
         level = hist[:4].mean(axis=0)
@@ -110,6 +112,19 @@ def forecast_at(args):
     return fc
 
 
+def correct_bias(P, A, origins, window=8):
+    """Scale each forecast by how far recent forecasts ran high or low in total.
+
+    At week o only forecasts whose four weeks have already passed are used.
+    """
+    out = P.copy()
+    for i, o in enumerate(origins):
+        seen = [j for j, q in enumerate(origins) if q + HORIZON <= o][-window:]
+        if seen:
+            out[i] *= np.clip(A[seen].sum() / P[seen].sum(), 0.7, 1.4)
+    return out
+
+
 def score(F, A):
     """F, A: (origins, horizon, products). Errors as % of units sold."""
     cum_f, cum_a = F[:, :LEAD_PLUS_REVIEW].sum(axis=1), A[:, :LEAD_PLUS_REVIEW].sum(axis=1)
@@ -120,20 +135,23 @@ def score(F, A):
 
 def main(project):
     project = Path(project)
-    units = pd.read_parquet(project / "data/weekly_units.parquet")
+    units = pd.read_parquet(project / "data/weekly_units.parquet") - pd.read_parquet(project / "data/weekly_bulk.parquet")
     price = pd.read_csv(project / "data/products.csv", index_col="StockCode").avg_price.reindex(units.columns).to_numpy()
     Y, weeks = units.to_numpy(float), units.index
     T = len(Y)
-    test_start, val_start = T - TEST_WEEKS, T - TEST_WEEKS - VALIDATION_WEEKS
+    test_start = T - TEST_WEEKS
 
     origins = list(range(FIRST_ORIGIN, T + 1))  # the last one looks past the end of the data
     with ProcessPoolExecutor(WORKERS) as pool:
-        results = list(pool.map(forecast_at, [(Y[:o], o, weeks, price) for o in origins]))
+        # Later dates have more history and take longest, so start with them.
+        results = list(pool.map(forecast_at, [(Y[:o], o, weeks, price) for o in reversed(origins)]))[::-1]
     preds = {k: np.stack([r[k] for r in results]) for k in results[0]}
     padded = np.vstack([Y, np.full((HORIZON, Y.shape[1]), np.nan)])
     actual = np.stack([padded[o:o + HORIZON] for o in origins])
+    for k in ("ML (absolute error)", "ML blend"):
+        preds[k + ", bias-corrected"] = correct_bias(preds[k], actual, origins)
     # Validation forecasts must end before the test period begins.
-    val = np.array([val_start <= o and o + HORIZON <= test_start for o in origins])
+    val = np.array([VALIDATION_START <= o and o + HORIZON <= test_start for o in origins])
     test = np.array([test_start <= o <= T - HORIZON for o in origins])
 
     table = {split: pd.DataFrame({k: score(p[m], actual[m]) for k, p in preds.items()}).T.sort_values("three_week_error_pct")

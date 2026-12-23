@@ -1,0 +1,13 @@
+deliveries,demand_met,basis,safety_factor,avg_stock_cost,total_cost
+Always 2 weeks,0.95,on average,0.823,91935.964,115788.119
+Always 2 weeks,0.95,in 95% of runs,1.262,111032.558,89727.498
+Always 2 weeks,0.98,on average,1.684,130102.617,77190.843
+Always 2 weeks,0.98,in 95% of runs,2.369,161720.372,69243.517
+Sometimes late,0.95,on average,1.012,109977.948,123245.567
+Sometimes late,0.95,in 95% of runs,1.496,135536.42,96412.422
+Sometimes late,0.98,on average,1.885,156736.749,85594.209
+Sometimes late,0.98,in 95% of runs,2.743,204516.279,78277.664
+Erratic,0.95,on average,1.039,110533.133,122424.219
+Erratic,0.95,in 95% of runs,1.51,134603.389,95632.658
+Erratic,0.98,on average,1.878,153916.993,84873.355
+Erratic,0.98,in 95% of runs,2.62,193670.734,76926.25

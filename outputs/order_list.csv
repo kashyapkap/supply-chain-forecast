@@ -1,201 +1,201 @@
-StockCode,product,forecast_next_4_weeks,safety_stock,order_up_to,simulated_on_hand,simulated_on_order,suggested_order,weeks_of_stock_on_hand,status
-22197,Small Popcorn Holder,3104.0,4699.0,7803.0,50.0,5483.0,2270.0,0.1,Order
-82600,No Singing Metal Sign,378.0,511.0,889.0,0.0,0.0,889.0,0.0,Out of stock
-21181,Please One Person Metal Sign,712.0,1114.0,1826.0,946.0,0.0,880.0,5.3,Order
-21166,Cook With Wine Metal Sign,344.0,855.0,1199.0,333.0,0.0,866.0,3.9,At risk
-84347,Rotating Silver Angels T-Light Hldr,2254.0,1325.0,3580.0,585.0,2166.0,829.0,1.0,Order
-22355,Charlotte Bag Suki Design,1249.0,614.0,1701.0,0.0,1024.0,677.0,0.0,Out of stock
-22178,Victorian Glass Hanging T-Light,899.0,1237.0,2137.0,1128.0,431.0,578.0,5.0,Order
-84945,Multi Colour Silver T-Light Holder,748.0,797.0,1545.0,356.0,727.0,462.0,1.9,Order
-20724,Red Retrospot Charlotte Bag,706.0,667.0,1373.0,108.0,913.0,352.0,0.6,Order
-21915,Red  Harmonica In Box,845.0,1908.0,2754.0,2210.0,192.0,352.0,10.5,Order
-85152,Hand Over The Chocolate   Sign,362.0,576.0,938.0,638.0,0.0,300.0,7.0,Order
-85099C,Jumbo  Bag Baroque Black White,654.0,672.0,1217.0,340.0,588.0,289.0,2.1,Order
-22560,Traditional Modelling Clay,396.0,401.0,797.0,288.0,229.0,280.0,2.9,Order
-21232,Strawberry Ceramic Trinket Box,655.0,655.0,1311.0,0.0,1038.0,273.0,0.0,Out of stock
-84970S,Hanging Heart Zinc T-Light Holder,319.0,509.0,828.0,340.0,219.0,269.0,4.3,Order
-20719,Woodland Charlotte Bag,690.0,570.0,1170.0,493.0,418.0,259.0,2.9,Order
-22385,Jumbo Bag Spaceboy Design,310.0,729.0,977.0,624.0,95.0,258.0,8.1,Order
-22659,Lunch Box I Love London,401.0,945.0,1347.0,985.0,117.0,245.0,9.8,Order
-84949,Silver Hanging T-Light Holder,330.0,354.0,684.0,16.0,430.0,238.0,0.2,Order
-22386,Jumbo Bag Pink Polkadot,721.0,1273.0,1994.0,1659.0,105.0,230.0,9.2,Order
-21210,Set Of 72 Retrospot Paper  Doilies,400.0,503.0,903.0,217.0,465.0,221.0,2.2,Order
-22411,Jumbo Shopper Vintage Red Paisley,506.0,648.0,1154.0,531.0,403.0,220.0,4.2,Order
-21731,Red Toadstool Led Night Light,939.0,1064.0,1960.0,433.0,1318.0,209.0,1.8,Order
-22112,Chocolate Hot Water Bottle,939.0,519.0,1458.0,305.0,945.0,208.0,1.3,Order
-85099F,Jumbo Bag Strawberry,469.0,1279.0,1636.0,1432.0,0.0,204.0,12.2,Order
-82494L,Wooden Frame Antique White,491.0,411.0,902.0,203.0,496.0,203.0,1.7,Order
-79321,Chilli Lights,924.0,918.0,1697.0,296.0,1200.0,201.0,1.3,Order
-20713,Jumbo Bag Owls,370.0,1030.0,1400.0,1200.0,0.0,200.0,13.0,Order
-21175,Gin + Tonic Diet Metal Sign,355.0,1659.0,2014.0,1257.0,568.0,189.0,14.2,Order
-21977,Pack Of 60 Pink Paisley Cake Cases,827.0,1765.0,2510.0,1424.0,902.0,184.0,6.9,Order
-21733,Red Hanging Heart T-Light Holder,421.0,822.0,1242.0,577.0,492.0,173.0,5.5,Order
-84992,72 Sweetheart Fairy Cake Cases,581.0,972.0,1447.0,806.0,474.0,167.0,5.5,Order
-21212,Pack Of 72 Retrospot Cake Cases,1302.0,1543.0,2652.0,1849.0,640.0,163.0,5.7,Order
-21479,White Skull Hot Water Bottle,530.0,418.0,882.0,1.0,726.0,155.0,0.0,Order
-84946,Antique Silver Tea Glass Etched,1137.0,987.0,2124.0,1189.0,786.0,149.0,4.2,Order
-84978,Hanging Heart Jar T-Light Holder,301.0,713.0,1014.0,411.0,454.0,149.0,5.5,Order
-20723,Strawberry Charlotte Bag,356.0,453.0,810.0,225.0,442.0,143.0,2.5,Order
-82583,Hot Baths Metal Sign,374.0,679.0,1053.0,620.0,293.0,140.0,6.6,Order
-21231,Sweetheart Ceramic Trinket Box,345.0,436.0,781.0,368.0,273.0,140.0,4.3,Order
-22138,Baking Set 9 Piece Retrospot,286.0,488.0,773.0,138.0,502.0,133.0,1.9,Order
-72741,Grand Chocolatecandle,304.0,567.0,872.0,297.0,447.0,128.0,3.9,Order
-84997A,Green 3 Piece Mini Dots Cutlery Set,175.0,259.0,404.0,220.0,65.0,119.0,5.0,Order
-22356,Charlotte Bag Pink Polkadot,500.0,477.0,978.0,227.0,637.0,114.0,1.8,Order
-20725,Lunch Bag Red Retrospot,630.0,821.0,1451.0,825.0,512.0,114.0,5.2,Order
-22457,Natural Slate Heart Chalkboard,519.0,394.0,848.0,466.0,270.0,112.0,3.6,Order
-20914,Set/5 Red Retrospot Lid Glass Bowls,282.0,448.0,729.0,299.0,322.0,108.0,4.2,Order
-22111,Scottie Dog Hot Water Bottle,629.0,550.0,1144.0,637.0,399.0,108.0,4.1,Order
-22555,Plasters In Tin Strongman,356.0,331.0,687.0,376.0,204.0,107.0,4.2,Order
-84970L,Single Heart Zinc T-Light Holder,196.0,412.0,608.0,504.0,0.0,104.0,10.3,Order
-82486,Wood S/3 Cabinet Ant White Finish,147.0,98.0,245.0,27.0,121.0,97.0,0.7,Order
-84879,Assorted Colour Bird Ornament,1588.0,2651.0,4239.0,2432.0,1711.0,96.0,6.1,Order
-22467,Gumball Coat Rack,375.0,569.0,944.0,476.0,376.0,92.0,5.1,Order
-82483,Wood 2 Drawer Cabinet White Finish,166.0,159.0,316.0,89.0,137.0,90.0,2.1,Order
-20727,Lunch Bag  Black Skull.,433.0,521.0,954.0,176.0,689.0,89.0,1.6,Order
-21314,Small Glass Heart Trinket Pot,239.0,216.0,455.0,148.0,229.0,78.0,2.5,Order
-21930,Jumbo Storage Bag Skulls,258.0,408.0,666.0,533.0,58.0,75.0,8.3,Order
-22139,Retrospot Tea Set Ceramic 11 Pc,214.0,229.0,443.0,71.0,298.0,74.0,1.3,Order
-85099B,Jumbo Bag Red Retrospot,1738.0,2321.0,4059.0,2884.0,1103.0,72.0,6.6,Order
-82482,Wooden Picture Frame White Finish,380.0,516.0,896.0,671.0,154.0,71.0,7.1,Order
-84947,Antique Silver Tea Glass Engraved,377.0,718.0,1094.0,522.0,503.0,69.0,5.5,Order
-21790,Vintage Snap Cards,782.0,831.0,1613.0,506.0,1038.0,69.0,2.6,Order
-21213,Pack Of 72 Skull Cake Cases,561.0,960.0,1408.0,1345.0,0.0,63.0,9.6,Order
-84029E,Red Woolly Hottie White Heart.,827.0,585.0,1388.0,338.0,992.0,58.0,1.6,Order
-21481,Fawn Blue Hot Water Bottle,353.0,317.0,628.0,257.0,314.0,57.0,2.9,Order
-20685,Doormat Red Retrospot,131.0,415.0,546.0,344.0,147.0,55.0,10.5,Order
-22294,Heart Filigree Dove  Small,272.0,476.0,748.0,518.0,175.0,55.0,7.6,Order
-22041,"Record Frame 7"" Single Size",260.0,215.0,462.0,173.0,237.0,52.0,2.7,Order
-21108,Fairy Cake Flannel Assorted Colour,393.0,2555.0,2948.0,1815.0,1081.0,52.0,18.5,Order
-84997B,Red 3 Piece Mini Dots Cutlery Set,282.0,399.0,629.0,318.0,260.0,51.0,4.5,Order
-22297,Heart Ivory Trellis Small,185.0,390.0,566.0,499.0,17.0,50.0,10.8,Order
-48187,Doormat New England,76.0,490.0,566.0,382.0,134.0,50.0,20.2,Order
-21216,"Set 3 Retrospot Tea,Coffee,Sugar",72.0,163.0,236.0,99.0,90.0,47.0,5.5,Order
-22423,Regency Cakestand 3 Tier,677.0,738.0,1337.0,783.0,508.0,46.0,4.6,Order
-22061,Large Cake Stand  Hanging Strawbery,16.0,48.0,63.0,0.0,17.0,46.0,0.0,Out of stock
-22379,Recycling Bag Retrospot,264.0,587.0,792.0,619.0,132.0,41.0,9.4,Order
-21535,Red Retrospot Small Milk Jug,110.0,218.0,311.0,236.0,35.0,40.0,8.6,Order
-84997C,Blue 3 Piece Mini Dots Cutlery Set,186.0,391.0,577.0,49.0,489.0,39.0,1.1,Order
-22296,Heart Ivory Trellis Large,93.0,256.0,349.0,199.0,113.0,37.0,8.6,Order
-85014A,Black/Blue Polkadot Umbrella,52.0,111.0,163.0,122.0,5.0,36.0,9.4,Order
-84029G,Knitted Union Flag Hot Water Bottle,542.0,289.0,771.0,428.0,308.0,35.0,3.2,Order
-22384,Lunch Bag Pink Polkadot,269.0,577.0,846.0,461.0,356.0,29.0,6.9,Order
-85123A,White Hanging Heart T-Light Holder,1680.0,2739.0,4323.0,1630.0,2667.0,26.0,3.9,Order
-21218,Red Spotty Biscuit Tin,124.0,210.0,319.0,97.0,196.0,26.0,3.1,Order
-22556,Plasters In Tin Circus Parade,301.0,305.0,607.0,254.0,328.0,25.0,3.4,Order
-84997D,Pink 3 Piece Mini Dots Cutlery Set,247.0,445.0,666.0,32.0,609.0,25.0,0.5,At risk
-21136,Painted Metal Pears Assorted,196.0,236.0,432.0,335.0,74.0,23.0,6.8,Order
-22561,Wooden School Colouring Set,278.0,566.0,844.0,480.0,341.0,23.0,6.9,Order
-20718,Red Retrospot Shopper Bag,170.0,307.0,477.0,351.0,104.0,22.0,8.3,Order
-21843,Red Retrospot Cake Stand,88.0,154.0,242.0,108.0,112.0,22.0,4.9,Order
-21259,Victorian Sewing Box Small,77.0,123.0,191.0,89.0,81.0,21.0,4.6,Order
-85150,Ladies & Gentlemen Metal Sign,263.0,376.0,638.0,450.0,167.0,21.0,6.9,Order
-20749,Assorted Colour Mini Cases,78.0,153.0,231.0,133.0,77.0,21.0,6.8,Order
-21754,Home Building Block Word,137.0,151.0,269.0,128.0,121.0,20.0,3.7,Order
-85066,Cream Sweetheart Mini Chest,72.0,148.0,220.0,161.0,41.0,18.0,8.9,Order
-21533,Retro Spot Large Milk Jug,38.0,135.0,170.0,143.0,9.0,18.0,15.1,Order
-22499,Wooden Union Jack Bunting,28.0,287.0,310.0,294.0,0.0,16.0,41.7,Order
-21928,Jumbo Bag Scandinavian Paisley,286.0,638.0,923.0,910.0,0.0,13.0,12.7,Order
-20726,Lunch Bag Woodland,412.0,499.0,848.0,542.0,296.0,10.0,5.3,Order
-22468,Babushka Lights String Of 10,29.0,53.0,82.0,12.0,62.0,8.0,1.7,Order
-21621,Vintage Union Jack Bunting,53.0,335.0,382.0,356.0,18.0,8.0,27.0,Order
-20750,Red Retrospot Mini Cases,117.0,81.0,184.0,57.0,120.0,7.0,1.9,Order
-21929,Jumbo Bag Pink Vintage Paisley,332.0,687.0,941.0,935.0,0.0,6.0,11.3,Order
-22557,Plasters In Tin Vintage Paisley,211.0,357.0,568.0,365.0,197.0,6.0,6.9,Order
-21914,Blue Harmonica In Box,455.0,548.0,1002.0,0.0,998.0,4.0,0.0,Out of stock
-21524,Doormat Spotty Home Sweet Home,64.0,139.0,198.0,97.0,97.0,4.0,6.0,Order
-22456,Natural Slate Chalkboard Large,88.0,80.0,168.0,105.0,60.0,3.0,4.8,Order
-48185,Doormat Fairy Cake,49.0,663.0,712.0,633.0,76.0,3.0,51.5,Order
-22171,3 Hook Photo Shelf Antique White,36.0,260.0,296.0,256.0,39.0,1.0,28.3,Order
-22381,Toy Tidy Pink Polkadot,96.0,351.0,447.0,363.0,83.0,1.0,15.1,Order
-15056BL,Edwardian Parasol Black,75.0,244.0,304.0,378.0,44.0,0.0,20.2,OK
-22188,Black Heart Card Holder,44.0,440.0,484.0,599.0,0.0,0.0,54.8,OK
-21755,Love Building Block Word,73.0,143.0,201.0,165.0,45.0,0.0,9.1,OK
-47590B,Pink Happy Birthday Bunting,52.0,222.0,262.0,225.0,63.0,0.0,17.3,OK
-22077,6 Ribbons Rustic Charm,458.0,459.0,916.0,815.0,127.0,0.0,7.1,OK
-20728,Lunch Bag Cars Blue,345.0,571.0,916.0,456.0,504.0,0.0,5.3,OK
-21527,Red Retrospot Traditional Teapot,0.0,69.0,69.0,98.0,0.0,0.0,980.0,OK
-22326,Round Snack Boxes Set Of4 Woodland,430.0,540.0,944.0,435.0,513.0,0.0,4.0,OK
-48138,Doormat Union Flag,84.0,418.0,502.0,365.0,141.0,0.0,17.5,OK
-22090,Paper Bunting Retrospot,146.0,461.0,607.0,485.0,122.0,0.0,13.3,OK
-84078A,Set/4 White Retro Storage Cubes,10.0,36.0,46.0,42.0,4.0,0.0,16.1,OK
-22189,Cream Heart Card Holder,129.0,748.0,877.0,995.0,0.0,0.0,30.8,OK
-21137,Black Record Cover Frame,724.0,921.0,1644.0,761.0,927.0,0.0,4.2,OK
-15056N,Edwardian Parasol Natural,72.0,308.0,380.0,313.0,123.0,0.0,17.3,OK
-21931,Jumbo Storage Bag Suki,424.0,612.0,1036.0,1044.0,0.0,0.0,9.9,OK
-21623,Vintage Union Jack Memoboard,23.0,604.0,627.0,655.0,0.0,0.0,112.2,OK
-47566,Party Bunting,304.0,1206.0,1510.0,857.0,694.0,0.0,11.3,OK
-22086,Paper Chain Kit 50'S Christmas,2916.0,2134.0,5050.0,1612.0,3673.0,0.0,2.2,OK
-22083,Paper Chain Kit Retrospot,303.0,261.0,564.0,129.0,444.0,0.0,1.7,OK
-22328,Round Snack Boxes Set Of 4 Fruits,287.0,356.0,643.0,294.0,351.0,0.0,4.1,OK
-22383,Lunch Bag Suki  Design,353.0,503.0,855.0,515.0,416.0,0.0,5.8,OK
-48194,Doormat Hearts,56.0,465.0,521.0,404.0,152.0,0.0,28.7,OK
-21523,Doormat Fancy Font Home Sweet Home,90.0,434.0,524.0,395.0,166.0,0.0,17.6,OK
-84406B,Cream Cupid Hearts Coat Hanger,46.0,221.0,259.0,259.0,6.0,0.0,22.7,OK
-71459,Hanging Jam Jar T-Light Holder,302.0,787.0,1089.0,721.0,430.0,0.0,9.6,OK
-84991,60 Teatime Fairy Cake Cases,818.0,1067.0,1763.0,906.0,869.0,0.0,4.4,OK
-22507,Memo Board Retrospot  Design,92.0,349.0,432.0,368.0,72.0,0.0,16.0,OK
-48129,Doormat Topiary,11.0,181.0,192.0,198.0,6.0,0.0,71.5,OK
-22617,Baking Set Spaceboy Design,139.0,247.0,387.0,167.0,236.0,0.0,4.8,OK
-48188,Doormat Welcome Puppies,5.0,399.0,404.0,473.0,0.0,0.0,347.2,OK
-48111,Doormat 3 Smiley Cats,24.0,280.0,304.0,295.0,14.0,0.0,49.4,OK
-85014B,Red Retrospot Umbrella,74.0,185.0,259.0,260.0,0.0,0.0,14.1,OK
-21622,Vintage Union Jack Cushion Cover,6.0,36.0,40.0,44.0,0.0,0.0,30.9,OK
-22505,Memo Board Cottage Design,51.0,159.0,207.0,202.0,46.0,0.0,15.7,OK
-35004C,Set Of 3 Coloured  Flying Ducks,0.0,98.0,98.0,137.0,0.0,0.0,1370.0,OK
-22554,Plasters In Tin Woodland Animals,343.0,545.0,888.0,544.0,461.0,0.0,6.3,OK
-21080,Set/20 Red Retrospot Paper Napkins,385.0,657.0,1018.0,831.0,336.0,0.0,8.6,OK
-84836,Zinc Metal Heart Decoration,351.0,364.0,715.0,650.0,123.0,0.0,7.4,OK
-22569,Feltcraft Cushion Butterfly,19.0,288.0,296.0,502.0,0.0,0.0,106.4,OK
-22570,Feltcraft Cushion Rabbit,24.0,302.0,312.0,523.0,0.0,0.0,88.4,OK
-22444,Grow Your Own Plant In A Can,0.0,214.0,214.0,308.0,0.0,0.0,3080.0,OK
-84755,Colour Glass T-Light Holder Hanging,268.0,917.0,1185.0,914.0,500.0,0.0,13.6,OK
-22149,Feltcraft 6 Flower Friends,31.0,612.0,644.0,973.0,0.0,0.0,123.8,OK
-20972,Pink Cream Felt Craft Trinket Box,315.0,536.0,851.0,559.0,327.0,0.0,7.1,OK
-47590A,Blue Happy Birthday Bunting,34.0,163.0,197.0,170.0,70.0,0.0,20.1,OK
-48184,Doormat English Rose,47.0,241.0,288.0,214.0,80.0,0.0,18.0,OK
-20711,Jumbo Bag Toys,150.0,502.0,624.0,567.0,129.0,0.0,15.1,OK
-22551,Plasters In Tin Spaceboy,346.0,595.0,941.0,587.0,423.0,0.0,6.8,OK
-21485,Retrospot Heart Hot Water Bottle,441.0,446.0,888.0,434.0,526.0,0.0,3.9,OK
-15036,Assorted Colours Silk Fan,214.0,2241.0,2455.0,2526.0,0.0,0.0,47.3,OK
-21217,Red Retrospot Round Cake Tins,36.0,106.0,140.0,104.0,44.0,0.0,11.6,OK
-22585,Pack Of 6 Birdy Gift Tags,431.0,620.0,1051.0,739.0,424.0,0.0,6.9,OK
-20712,Jumbo Bag Woodland Animals,297.0,590.0,887.0,810.0,122.0,0.0,10.9,OK
-47566B,Tea Time Party Bunting,18.0,197.0,210.0,257.0,0.0,0.0,58.0,OK
-22382,Lunch Bag Spaceboy Design,429.0,510.0,892.0,383.0,596.0,0.0,3.6,OK
-22087,Paper Bunting White Lace,230.0,597.0,811.0,186.0,713.0,0.0,3.2,OK
-84077,World War 2 Gliders Asstd Designs,1426.0,4282.0,5708.0,5423.0,982.0,0.0,15.2,OK
-22113,Grey Heart Hot Water Bottle,415.0,315.0,731.0,483.0,253.0,0.0,4.6,OK
-22084,Paper Chain Kit Empire,2.0,1025.0,1026.0,1420.0,0.0,0.0,3531.0,OK
-48116,Doormat Multicolour Stripe,23.0,284.0,307.0,346.0,0.0,0.0,60.3,OK
-47591D,Pink Fairy Cake Childrens Apron,225.0,269.0,456.0,124.0,338.0,0.0,2.2,OK
-22169,Family Album White Picture Frame,39.0,88.0,127.0,63.0,70.0,0.0,6.5,OK
-21121,Set/10 Red Polkadot Party Candles,161.0,574.0,734.0,715.0,146.0,0.0,17.8,OK
-20679,Edwardian Parasol Red,41.0,161.0,201.0,260.0,45.0,0.0,25.5,OK
-21559,Strawberry Lunch Box With Cutlery,108.0,258.0,366.0,359.0,53.0,0.0,13.4,OK
-22568,Feltcraft Cushion Owl,102.0,321.0,424.0,541.0,129.0,0.0,21.1,OK
-21156,Retrospot Childrens Apron,150.0,277.0,427.0,3.0,430.0,0.0,0.1,OK
-22366,Doormat Airmail,21.0,109.0,130.0,127.0,11.0,0.0,23.7,OK
-21340,Classic Metal Birdcage Plant Holder,36.0,73.0,103.0,71.0,34.0,0.0,7.9,OK
-21936,Red Retrospot Picnic Bag,38.0,381.0,419.0,444.0,0.0,0.0,46.4,OK
-21955,Doormat Union Jack Guns And Roses,14.0,275.0,289.0,292.0,5.0,0.0,80.7,OK
-72760B,Vintage Cream 3 Basket Cake Stand,15.0,42.0,54.0,47.0,8.0,0.0,12.8,OK
-20971,Pink Blue Felt Craft Trinket Box,349.0,1611.0,1960.0,1598.0,558.0,0.0,18.3,OK
-21791,Vintage Heads And Tails Card Game,445.0,691.0,1136.0,451.0,782.0,0.0,4.0,OK
-71053,White Metal Lantern,62.0,140.0,202.0,171.0,39.0,0.0,11.0,OK
-21035,Set/2 Red Retrospot Tea Towels,81.0,254.0,335.0,256.0,86.0,0.0,12.7,OK
-21906,Pharmacie First Aid Tin,7.0,93.0,101.0,93.0,13.0,0.0,50.2,OK
-17003,Brocade Ring Purse,436.0,2204.0,2507.0,2430.0,379.0,0.0,22.3,OK
-21484,Chick Grey Hot Water Bottle,351.0,178.0,494.0,199.0,378.0,0.0,2.3,OK
-48173C,Doormat Black Flock,35.0,381.0,416.0,367.0,55.0,0.0,41.7,OK
-22295,Heart Filigree Dove Large,90.0,239.0,329.0,92.0,299.0,0.0,4.1,OK
-22487,White Wood Garden Plant Ladder,21.0,52.0,73.0,63.0,21.0,0.0,12.0,OK
-22333,Retrospot Party Bag + Sticker Set,105.0,355.0,460.0,343.0,226.0,0.0,13.1,OK
-22365,Doormat Respectable House,28.0,147.0,175.0,73.0,102.0,0.0,10.3,OK
-22352,Lunch Box With Cutlery Retrospot,124.0,193.0,295.0,333.0,0.0,0.0,10.7,OK
-22170,Picture Frame Wood Triple Portrait,40.0,102.0,140.0,89.0,52.0,0.0,8.9,OK
-21704,Bag 250G Swirly Marbles,231.0,472.0,703.0,481.0,277.0,0.0,8.3,OK
-21430,Set/3 Red Gingham Rose Storage Box,84.0,297.0,374.0,275.0,126.0,0.0,13.1,OK
-21094,Set/6 Red Spotty Paper Plates,202.0,551.0,752.0,874.0,0.0,0.0,17.3,OK
-21889,Wooden Box Of Dominoes,432.0,508.0,940.0,322.0,624.0,0.0,3.0,OK
-22367,Childrens Apron Spaceboy Design,173.0,254.0,427.0,205.0,242.0,0.0,4.7,OK
+StockCode,product,class,policy,forecast_next_4_weeks,reorder_point,order_up_to,simulated_on_hand,simulated_on_order,suggested_order,status
+22197,Small Popcorn Holder,AY,"Review weekly, watch safety stock",5542.0,8561.0,11128.0,922.0,5799.0,4407.0,Order
+84347,Rotating Silver Angels T-Light Hldr,AZ,Planner checks each order,1727.0,3074.0,3810.0,986.0,1506.0,1318.0,Order
+85123A,White Hanging Heart T-Light Holder,AX,"Automate reorders, review weekly",1572.0,3596.0,4561.0,1251.0,2139.0,1171.0,Order
+20713,Jumbo Bag Owls,AY,"Review weekly, watch safety stock",346.0,973.0,1709.0,693.0,0.0,1016.0,Order
+82600,No Singing Metal Sign,AY,"Review weekly, watch safety stock",311.0,585.0,1020.0,250.0,0.0,770.0,At risk
+22467,Gumball Coat Rack,AX,"Automate reorders, review weekly",341.0,834.0,1406.0,682.0,0.0,724.0,Order
+21231,Sweetheart Ceramic Trinket Box,AX,"Automate reorders, review weekly",344.0,907.0,1591.0,894.0,0.0,697.0,Order
+22659,Lunch Box I Love London,AX,"Automate reorders, review weekly",328.0,894.0,1442.0,748.0,0.0,694.0,Order
+84970L,Single Heart Zinc T-Light Holder,AX,"Automate reorders, review weekly",206.0,535.0,1143.0,513.0,0.0,630.0,Order
+22385,Jumbo Bag Spaceboy Design,AX,"Automate reorders, review weekly",236.0,672.0,1259.0,665.0,0.0,594.0,Order
+20914,Set/5 Red Retrospot Lid Glass Bowls,AX,"Automate reorders, review weekly",294.0,651.0,1095.0,512.0,0.0,583.0,Order
+84949,Silver Hanging T-Light Holder,AY,"Review weekly, watch safety stock",287.0,582.0,1015.0,493.0,0.0,522.0,Order
+22111,Scottie Dog Hot Water Bottle,AZ,Planner checks each order,496.0,944.0,1295.0,913.0,0.0,382.0,Order
+82483,Wood 2 Drawer Cabinet White Finish,AX,"Automate reorders, review weekly",153.0,286.0,483.0,75.0,195.0,213.0,Order
+21216,"Set 3 Retrospot Tea,Coffee,Sugar",AX,"Automate reorders, review weekly",73.0,178.0,329.0,133.0,0.0,196.0,Order
+82486,Wood S/3 Cabinet Ant White Finish,AX,"Automate reorders, review weekly",127.0,237.0,400.0,56.0,176.0,168.0,Order
+22061,Large Cake Stand  Hanging Strawbery,AY,"Review weekly, watch safety stock",57.0,107.0,174.0,36.0,0.0,138.0,At risk
+85066,Cream Sweetheart Mini Chest,AX,"Automate reorders, review weekly",65.0,139.0,241.0,120.0,0.0,121.0,Order
+21843,Red Retrospot Cake Stand,AY,"Review weekly, watch safety stock",67.0,152.0,259.0,149.0,0.0,110.0,Order
+79321,Chilli Lights,AY,"Review weekly, watch safety stock",833.0,1544.0,1985.0,640.0,1343.0,0.0,OK
+22423,Regency Cakestand 3 Tier,AX,"Automate reorders, review weekly",490.0,1282.0,1550.0,1064.0,268.0,0.0,OK
+85099B,Jumbo Bag Red Retrospot,AX,"Automate reorders, review weekly",1602.0,4247.0,5767.0,4329.0,0.0,0.0,OK
+47566,Party Bunting,AY,"Review weekly, watch safety stock",365.0,1474.0,1883.0,1156.0,806.0,0.0,OK
+22086,Paper Chain Kit 50'S Christmas,AZ,Planner checks each order,3359.0,5718.0,6697.0,1848.0,4617.0,0.0,OK
+22189,Cream Heart Card Holder,AY,"Review weekly, watch safety stock",116.0,291.0,561.0,548.0,0.0,0.0,OK
+21232,Strawberry Ceramic Trinket Box,AX,"Automate reorders, review weekly",544.0,1344.0,2171.0,1190.0,846.0,0.0,OK
+22112,Chocolate Hot Water Bottle,AZ,Planner checks each order,959.0,1457.0,1889.0,823.0,845.0,0.0,OK
+21754,Home Building Block Word,AX,"Automate reorders, review weekly",109.0,245.0,423.0,267.0,0.0,0.0,OK
+21929,Jumbo Bag Pink Vintage Paisley,AX,"Automate reorders, review weekly",283.0,975.0,1573.0,1699.0,0.0,0.0,OK
+82494L,Wooden Frame Antique White,AX,"Automate reorders, review weekly",434.0,803.0,1297.0,488.0,611.0,0.0,OK
+22139,Retrospot Tea Set Ceramic 11 Pc,AY,"Review weekly, watch safety stock",297.0,660.0,1001.0,551.0,425.0,0.0,OK
+84879,Assorted Colour Bird Ornament,AY,"Review weekly, watch safety stock",1721.0,4169.0,5602.0,2699.0,1773.0,0.0,OK
+21931,Jumbo Storage Bag Suki,AX,"Automate reorders, review weekly",460.0,1161.0,1894.0,1831.0,0.0,0.0,OK
+85099C,Jumbo  Bag Baroque Black White,AX,"Automate reorders, review weekly",542.0,1182.0,1999.0,749.0,894.0,0.0,OK
+20685,Doormat Red Retrospot,AY,"Review weekly, watch safety stock",131.0,310.0,487.0,246.0,174.0,0.0,OK
+21621,Vintage Union Jack Bunting,AY,"Review weekly, watch safety stock",47.0,209.0,327.0,248.0,0.0,0.0,OK
+22386,Jumbo Bag Pink Polkadot,AX,"Automate reorders, review weekly",687.0,1774.0,2837.0,1968.0,0.0,0.0,OK
+85099F,Jumbo Bag Strawberry,AX,"Automate reorders, review weekly",428.0,1597.0,2375.0,2223.0,0.0,0.0,OK
+20725,Lunch Bag Red Retrospot,AX,"Automate reorders, review weekly",625.0,1478.0,2439.0,1768.0,0.0,0.0,OK
+21623,Vintage Union Jack Memoboard,AZ,Planner checks each order,26.0,108.0,197.0,223.0,0.0,0.0,OK
+22355,Charlotte Bag Suki Design,AX,"Automate reorders, review weekly",1010.0,1604.0,2683.0,1024.0,1037.0,0.0,OK
+22178,Victorian Glass Hanging T-Light,AX,"Automate reorders, review weekly",880.0,1830.0,2912.0,575.0,1404.0,0.0,OK
+84078A,Set/4 White Retro Storage Cubes,AX,"Automate reorders, review weekly",13.0,57.0,79.0,59.0,24.0,0.0,OK
+21181,Please One Person Metal Sign,AY,"Review weekly, watch safety stock",492.0,1620.0,2471.0,2022.0,0.0,0.0,OK
+21928,Jumbo Bag Scandinavian Paisley,AX,"Automate reorders, review weekly",298.0,891.0,1476.0,1458.0,0.0,0.0,OK
+48185,Doormat Fairy Cake,AZ,Planner checks each order,46.0,137.0,259.0,103.0,138.0,0.0,OK
+21523,Doormat Fancy Font Home Sweet Home,AY,"Review weekly, watch safety stock",85.0,246.0,416.0,281.0,0.0,0.0,OK
+48194,Doormat Hearts,AY,"Review weekly, watch safety stock",71.0,175.0,328.0,199.0,154.0,0.0,OK
+84997D,Pink 3 Piece Mini Dots Cutlery Set,AY,"Review weekly, watch safety stock",200.0,421.0,773.0,242.0,479.0,0.0,OK
+84997B,Red 3 Piece Mini Dots Cutlery Set,AY,"Review weekly, watch safety stock",86.0,290.0,487.0,295.0,231.0,0.0,OK
+22328,Round Snack Boxes Set Of 4 Fruits,AY,"Review weekly, watch safety stock",193.0,495.0,857.0,515.0,0.0,0.0,OK
+21915,Red  Harmonica In Box,AY,"Review weekly, watch safety stock",327.0,1323.0,2472.0,2432.0,0.0,0.0,OK
+21731,Red Toadstool Led Night Light,AX,"Automate reorders, review weekly",692.0,1400.0,2239.0,74.0,1696.0,0.0,OK
+22383,Lunch Bag Suki  Design,AX,"Automate reorders, review weekly",366.0,858.0,1550.0,1265.0,0.0,0.0,OK
+84029E,Red Woolly Hottie White Heart.,AZ,Planner checks each order,462.0,1223.0,1580.0,1234.0,554.0,0.0,OK
+20727,Lunch Bag  Black Skull.,AX,"Automate reorders, review weekly",462.0,977.0,1810.0,696.0,1036.0,0.0,OK
+22083,Paper Chain Kit Retrospot,AX,"Automate reorders, review weekly",271.0,550.0,920.0,393.0,356.0,0.0,OK
+22188,Black Heart Card Holder,AZ,Planner checks each order,33.0,104.0,227.0,258.0,0.0,0.0,OK
+22326,Round Snack Boxes Set Of4 Woodland,AX,"Automate reorders, review weekly",338.0,710.0,1199.0,524.0,678.0,0.0,OK
+48187,Doormat New England,AY,"Review weekly, watch safety stock",85.0,242.0,413.0,102.0,248.0,0.0,OK
+21755,Love Building Block Word,AX,"Automate reorders, review weekly",66.0,208.0,359.0,334.0,0.0,0.0,OK
+15056BL,Edwardian Parasol Black,AY,"Review weekly, watch safety stock",77.0,258.0,464.0,361.0,254.0,0.0,OK
+22379,Recycling Bag Retrospot,AY,"Review weekly, watch safety stock",211.0,470.0,894.0,591.0,0.0,0.0,OK
+22090,Paper Bunting Retrospot,AY,"Review weekly, watch safety stock",147.0,513.0,823.0,526.0,0.0,0.0,OK
+22457,Natural Slate Heart Chalkboard,AX,"Automate reorders, review weekly",376.0,798.0,1282.0,981.0,0.0,0.0,OK
+21733,Red Hanging Heart T-Light Holder,AY,"Review weekly, watch safety stock",586.0,1002.0,1448.0,203.0,1049.0,0.0,OK
+84946,Antique Silver Tea Glass Etched,AX,"Automate reorders, review weekly",1253.0,2321.0,3547.0,2522.0,0.0,0.0,OK
+22411,Jumbo Shopper Vintage Red Paisley,AX,"Automate reorders, review weekly",493.0,1243.0,2018.0,1334.0,0.0,0.0,OK
+15056N,Edwardian Parasol Natural,AX,"Automate reorders, review weekly",79.0,303.0,513.0,293.0,303.0,0.0,OK
+21212,Pack Of 72 Retrospot Cake Cases,AX,"Automate reorders, review weekly",1172.0,2801.0,4967.0,4207.0,0.0,0.0,OK
+21137,Black Record Cover Frame,AY,"Review weekly, watch safety stock",310.0,651.0,1110.0,823.0,0.0,0.0,OK
+48138,Doormat Union Flag,AY,"Review weekly, watch safety stock",91.0,308.0,484.0,206.0,172.0,0.0,OK
+22384,Lunch Bag Pink Polkadot,AX,"Automate reorders, review weekly",298.0,792.0,1435.0,717.0,679.0,0.0,OK
+84997C,Blue 3 Piece Mini Dots Cutlery Set,AY,"Review weekly, watch safety stock",141.0,312.0,559.0,515.0,0.0,0.0,OK
+47590B,Pink Happy Birthday Bunting,AY,"Review weekly, watch safety stock",50.0,165.0,328.0,284.0,0.0,0.0,OK
+21175,Gin + Tonic Diet Metal Sign,AY,"Review weekly, watch safety stock",373.0,883.0,1585.0,907.0,0.0,0.0,OK
+22077,6 Ribbons Rustic Charm,AX,"Automate reorders, review weekly",442.0,964.0,1723.0,1104.0,0.0,0.0,OK
+20728,Lunch Bag Cars Blue,AX,"Automate reorders, review weekly",368.0,864.0,1598.0,962.0,0.0,0.0,OK
+20726,Lunch Bag Woodland,AX,"Automate reorders, review weekly",261.0,704.0,1316.0,577.0,807.0,0.0,OK
+21527,Red Retrospot Traditional Teapot,AZ,Planner checks each order,0.0,0.0,0.0,56.0,0.0,0.0,OK
+82482,Wooden Picture Frame White Finish,AX,"Automate reorders, review weekly",354.0,696.0,1239.0,963.0,0.0,0.0,OK
+84029G,Knitted Union Flag Hot Water Bottle,AZ,Planner checks each order,310.0,733.0,1013.0,528.0,558.0,0.0,OK
+21485,Retrospot Heart Hot Water Bottle,AZ,Planner checks each order,349.0,656.0,954.0,729.0,281.0,0.0,OK
+20711,Jumbo Bag Toys,AY,"Review weekly, watch safety stock",101.0,341.0,647.0,419.0,0.0,0.0,OK
+22551,Plasters In Tin Spaceboy,AY,"Review weekly, watch safety stock",353.0,783.0,1472.0,524.0,719.0,0.0,OK
+72741,Grand Chocolatecandle,AY,"Review weekly, watch safety stock",350.0,899.0,1533.0,296.0,816.0,0.0,OK
+21479,White Skull Hot Water Bottle,AZ,Planner checks each order,501.0,883.0,1159.0,724.0,369.0,0.0,OK
+22585,Pack Of 6 Birdy Gift Tags,AY,"Review weekly, watch safety stock",274.0,997.0,1580.0,921.0,666.0,0.0,OK
+22507,Memo Board Retrospot  Design,AY,"Review weekly, watch safety stock",71.0,149.0,322.0,237.0,0.0,0.0,OK
+22382,Lunch Bag Spaceboy Design,AX,"Automate reorders, review weekly",429.0,911.0,1702.0,102.0,1187.0,0.0,OK
+21166,Cook With Wine Metal Sign,AY,"Review weekly, watch safety stock",315.0,930.0,1638.0,1636.0,0.0,0.0,OK
+47566B,Tea Time Party Bunting,AY,"Review weekly, watch safety stock",23.0,205.0,298.0,394.0,0.0,0.0,OK
+20724,Red Retrospot Charlotte Bag,AX,"Automate reorders, review weekly",865.0,1539.0,2875.0,479.0,1952.0,0.0,OK
+22087,Paper Bunting White Lace,AZ,Planner checks each order,189.0,598.0,826.0,223.0,985.0,0.0,OK
+21977,Pack Of 60 Pink Paisley Cake Cases,AX,"Automate reorders, review weekly",650.0,1700.0,3232.0,1375.0,1706.0,0.0,OK
+85152,Hand Over The Chocolate   Sign,AX,"Automate reorders, review weekly",302.0,733.0,1332.0,1173.0,0.0,0.0,OK
+71459,Hanging Jam Jar T-Light Holder,AX,"Automate reorders, review weekly",269.0,976.0,1948.0,1328.0,0.0,0.0,OK
+84991,60 Teatime Fairy Cake Cases,AX,"Automate reorders, review weekly",649.0,1669.0,3328.0,2145.0,0.0,0.0,OK
+22556,Plasters In Tin Circus Parade,AX,"Automate reorders, review weekly",288.0,633.0,1254.0,626.0,646.0,0.0,OK
+22456,Natural Slate Chalkboard Large,AX,"Automate reorders, review weekly",72.0,151.0,332.0,264.0,0.0,0.0,OK
+22138,Baking Set 9 Piece Retrospot,AY,"Review weekly, watch safety stock",432.0,774.0,1153.0,580.0,358.0,0.0,OK
+48184,Doormat English Rose,AY,"Review weekly, watch safety stock",59.0,158.0,295.0,90.0,203.0,0.0,OK
+15036,Assorted Colours Silk Fan,AY,"Review weekly, watch safety stock",253.0,1075.0,1954.0,1773.0,0.0,0.0,OK
+21524,Doormat Spotty Home Sweet Home,AY,"Review weekly, watch safety stock",61.0,137.0,267.0,153.0,0.0,0.0,OK
+21481,Fawn Blue Hot Water Bottle,AY,"Review weekly, watch safety stock",325.0,630.0,972.0,329.0,365.0,0.0,OK
+20750,Red Retrospot Mini Cases,AX,"Automate reorders, review weekly",88.0,163.0,312.0,83.0,213.0,0.0,OK
+20972,Pink Cream Felt Craft Trinket Box,AY,"Review weekly, watch safety stock",335.0,929.0,1717.0,1088.0,0.0,0.0,OK
+21314,Small Glass Heart Trinket Pot,AX,"Automate reorders, review weekly",221.0,416.0,839.0,556.0,0.0,0.0,OK
+20719,Woodland Charlotte Bag,AX,"Automate reorders, review weekly",547.0,1105.0,2058.0,783.0,1032.0,0.0,OK
+21080,Set/20 Red Retrospot Paper Napkins,AX,"Automate reorders, review weekly",369.0,952.0,1979.0,1821.0,0.0,0.0,OK
+84970S,Hanging Heart Zinc T-Light Holder,AX,"Automate reorders, review weekly",235.0,823.0,1559.0,1364.0,0.0,0.0,OK
+84836,Zinc Metal Heart Decoration,AX,"Automate reorders, review weekly",323.0,793.0,1504.0,1243.0,0.0,0.0,OK
+21210,Set Of 72 Retrospot Paper  Doilies,AY,"Review weekly, watch safety stock",301.0,668.0,1243.0,549.0,572.0,0.0,OK
+84978,Hanging Heart Jar T-Light Holder,AX,"Automate reorders, review weekly",281.0,847.0,1587.0,1383.0,0.0,0.0,OK
+22569,Feltcraft Cushion Butterfly,AY,"Review weekly, watch safety stock",36.0,232.0,417.0,491.0,0.0,0.0,OK
+22570,Feltcraft Cushion Rabbit,AY,"Review weekly, watch safety stock",35.0,175.0,351.0,465.0,0.0,0.0,OK
+22444,Grow Your Own Plant In A Can,BZ,"Review monthly, order cautiously",0.0,0.0,0.0,394.0,0.0,0.0,OK
+84755,Colour Glass T-Light Holder Hanging,AY,"Review weekly, watch safety stock",362.0,1125.0,2305.0,1018.0,1496.0,0.0,OK
+22149,Feltcraft 6 Flower Friends,AY,"Review weekly, watch safety stock",76.0,500.0,864.0,904.0,0.0,0.0,OK
+47590A,Blue Happy Birthday Bunting,AY,"Review weekly, watch safety stock",30.0,193.0,334.0,273.0,0.0,0.0,OK
+21108,Fairy Cake Flannel Assorted Colour,AZ,Planner checks each order,578.0,915.0,1491.0,636.0,609.0,0.0,OK
+48111,Doormat 3 Smiley Cats,AZ,Planner checks each order,29.0,76.0,160.0,84.0,0.0,0.0,OK
+22554,Plasters In Tin Woodland Animals,AX,"Automate reorders, review weekly",305.0,722.0,1385.0,974.0,0.0,0.0,OK
+22171,3 Hook Photo Shelf Antique White,AY,"Review weekly, watch safety stock",41.0,106.0,187.0,75.0,102.0,0.0,OK
+21622,Vintage Union Jack Cushion Cover,BY,"Automate, review monthly",8.0,46.0,88.0,72.0,0.0,0.0,OK
+84997A,Green 3 Piece Mini Dots Cutlery Set,AY,"Review weekly, watch safety stock",51.0,125.0,290.0,255.0,0.0,0.0,OK
+22505,Memo Board Cottage Design,AY,"Review weekly, watch safety stock",57.0,167.0,325.0,341.0,0.0,0.0,OK
+85014B,Red Retrospot Umbrella,AY,"Review weekly, watch safety stock",74.0,182.0,353.0,292.0,0.0,0.0,OK
+35004C,Set Of 3 Coloured  Flying Ducks,BZ,"Review monthly, order cautiously",0.0,0.0,0.0,0.0,0.0,0.0,OK
+48188,Doormat Welcome Puppies,AZ,Planner checks each order,18.0,92.0,189.0,190.0,0.0,0.0,OK
+21213,Pack Of 72 Skull Cake Cases,AX,"Automate reorders, review weekly",495.0,1296.0,2796.0,1976.0,0.0,0.0,OK
+85150,Ladies & Gentlemen Metal Sign,AY,"Review weekly, watch safety stock",176.0,446.0,827.0,723.0,0.0,0.0,OK
+84406B,Cream Cupid Hearts Coat Hanger,AY,"Review weekly, watch safety stock",47.0,201.0,352.0,323.0,0.0,0.0,OK
+21930,Jumbo Storage Bag Skulls,AX,"Automate reorders, review weekly",252.0,672.0,1253.0,562.0,589.0,0.0,OK
+20712,Jumbo Bag Woodland Animals,AX,"Automate reorders, review weekly",315.0,774.0,1431.0,868.0,0.0,0.0,OK
+21217,Red Retrospot Round Cake Tins,AY,"Review weekly, watch safety stock",37.0,104.0,187.0,153.0,0.0,0.0,OK
+48129,Doormat Topiary,AZ,Planner checks each order,17.0,74.0,158.0,82.0,0.0,0.0,OK
+22617,Baking Set Spaceboy Design,AY,"Review weekly, watch safety stock",154.0,290.0,517.0,429.0,0.0,0.0,OK
+22294,Heart Filigree Dove  Small,AY,"Review weekly, watch safety stock",234.0,608.0,1203.0,417.0,701.0,0.0,OK
+22555,Plasters In Tin Strongman,AX,"Automate reorders, review weekly",306.0,535.0,1129.0,843.0,0.0,0.0,OK
+22557,Plasters In Tin Vintage Paisley,AX,"Automate reorders, review weekly",197.0,536.0,1021.0,733.0,0.0,0.0,OK
+20971,Pink Blue Felt Craft Trinket Box,AY,"Review weekly, watch safety stock",387.0,855.0,1633.0,272.0,1496.0,0.0,OK
+84077,World War 2 Gliders Asstd Designs,AY,"Review weekly, watch safety stock",1850.0,4323.0,8406.0,3204.0,4372.0,0.0,OK
+21791,Vintage Heads And Tails Card Game,AY,"Review weekly, watch safety stock",394.0,820.0,1585.0,605.0,782.0,0.0,OK
+84945,Multi Colour Silver T-Light Holder,AY,"Review weekly, watch safety stock",672.0,1211.0,2209.0,326.0,1079.0,0.0,OK
+22113,Grey Heart Hot Water Bottle,AZ,Planner checks each order,312.0,607.0,953.0,753.0,0.0,0.0,OK
+22296,Heart Ivory Trellis Large,AX,"Automate reorders, review weekly",98.0,314.0,647.0,293.0,336.0,0.0,OK
+22381,Toy Tidy Pink Polkadot,AY,"Review weekly, watch safety stock",93.0,242.0,531.0,137.0,361.0,0.0,OK
+20749,Assorted Colour Mini Cases,AY,"Review weekly, watch safety stock",69.0,145.0,296.0,230.0,0.0,0.0,OK
+22499,Wooden Union Jack Bunting,AZ,Planner checks each order,23.0,198.0,273.0,359.0,0.0,0.0,OK
+82583,Hot Baths Metal Sign,AY,"Review weekly, watch safety stock",289.0,658.0,1239.0,837.0,0.0,0.0,OK
+22084,Paper Chain Kit Empire,AZ,Planner checks each order,12.0,310.0,345.0,1369.0,0.0,0.0,OK
+72760B,Vintage Cream 3 Basket Cake Stand,AY,"Review weekly, watch safety stock",14.0,59.0,111.0,78.0,0.0,0.0,OK
+21340,Classic Metal Birdcage Plant Holder,AX,"Automate reorders, review weekly",30.0,107.0,189.0,88.0,102.0,0.0,OK
+21790,Vintage Snap Cards,AY,"Review weekly, watch safety stock",914.0,1740.0,3218.0,1797.0,0.0,0.0,OK
+22366,Doormat Airmail,AY,"Review weekly, watch safety stock",30.0,78.0,182.0,106.0,0.0,0.0,OK
+21955,Doormat Union Jack Guns And Roses,AZ,Planner checks each order,14.0,46.0,103.0,94.0,0.0,0.0,OK
+21936,Red Retrospot Picnic Bag,AY,"Review weekly, watch safety stock",39.0,233.0,408.0,333.0,0.0,0.0,OK
+22568,Feltcraft Cushion Owl,AY,"Review weekly, watch safety stock",126.0,302.0,612.0,428.0,320.0,0.0,OK
+21156,Retrospot Childrens Apron,AY,"Review weekly, watch safety stock",126.0,328.0,669.0,184.0,305.0,0.0,OK
+21218,Red Spotty Biscuit Tin,AY,"Review weekly, watch safety stock",122.0,233.0,427.0,196.0,224.0,0.0,OK
+22356,Charlotte Bag Pink Polkadot,AX,"Automate reorders, review weekly",452.0,818.0,1690.0,925.0,0.0,0.0,OK
+21559,Strawberry Lunch Box With Cutlery,AX,"Automate reorders, review weekly",121.0,302.0,650.0,443.0,0.0,0.0,OK
+20679,Edwardian Parasol Red,AY,"Review weekly, watch safety stock",52.0,172.0,327.0,331.0,0.0,0.0,OK
+21121,Set/10 Red Polkadot Party Candles,AX,"Automate reorders, review weekly",182.0,487.0,1067.0,602.0,0.0,0.0,OK
+22169,Family Album White Picture Frame,AX,"Automate reorders, review weekly",49.0,106.0,219.0,134.0,0.0,0.0,OK
+22561,Wooden School Colouring Set,AY,"Review weekly, watch safety stock",292.0,623.0,1243.0,853.0,0.0,0.0,OK
+71053,White Metal Lantern,AX,"Automate reorders, review weekly",59.0,182.0,357.0,215.0,0.0,0.0,OK
+48116,Doormat Multicolour Stripe,AZ,Planner checks each order,20.0,87.0,158.0,179.0,0.0,0.0,OK
+47591D,Pink Fairy Cake Childrens Apron,AY,"Review weekly, watch safety stock",220.0,463.0,867.0,223.0,390.0,0.0,OK
+48173C,Doormat Black Flock,AZ,Planner checks each order,52.0,100.0,207.0,79.0,142.0,0.0,OK
+21484,Chick Grey Hot Water Bottle,AZ,Planner checks each order,267.0,528.0,807.0,610.0,341.0,0.0,OK
+22295,Heart Filigree Dove Large,AY,"Review weekly, watch safety stock",78.0,243.0,559.0,559.0,0.0,0.0,OK
+17003,Brocade Ring Purse,AY,"Review weekly, watch safety stock",364.0,1741.0,3858.0,2997.0,0.0,0.0,OK
+22487,White Wood Garden Plant Ladder,AX,"Automate reorders, review weekly",23.0,68.0,144.0,82.0,0.0,0.0,OK
+22560,Traditional Modelling Clay,AX,"Automate reorders, review weekly",274.0,694.0,1414.0,1243.0,0.0,0.0,OK
+22297,Heart Ivory Trellis Small,AX,"Automate reorders, review weekly",162.0,503.0,983.0,638.0,0.0,0.0,OK
+21914,Blue Harmonica In Box,AY,"Review weekly, watch safety stock",492.0,970.0,1834.0,646.0,1049.0,0.0,OK
+21906,Pharmacie First Aid Tin,AZ,Planner checks each order,13.0,56.0,122.0,130.0,0.0,0.0,OK
+84992,72 Sweetheart Fairy Cake Cases,AX,"Automate reorders, review weekly",322.0,757.0,1905.0,896.0,0.0,0.0,OK
+21136,Painted Metal Pears Assorted,AX,"Automate reorders, review weekly",238.0,532.0,1074.0,536.0,0.0,0.0,OK
+21035,Set/2 Red Retrospot Tea Towels,AY,"Review weekly, watch safety stock",53.0,131.0,305.0,110.0,171.0,0.0,OK
+20723,Strawberry Charlotte Bag,AX,"Automate reorders, review weekly",376.0,781.0,1696.0,189.0,968.0,0.0,OK
+20718,Red Retrospot Shopper Bag,AX,"Automate reorders, review weekly",173.0,504.0,988.0,564.0,0.0,0.0,OK
+84947,Antique Silver Tea Glass Engraved,AY,"Review weekly, watch safety stock",425.0,804.0,1681.0,896.0,0.0,0.0,OK
+22333,Retrospot Party Bag + Sticker Set,AX,"Automate reorders, review weekly",109.0,336.0,774.0,409.0,473.0,0.0,OK
+22170,Picture Frame Wood Triple Portrait,AY,"Review weekly, watch safety stock",39.0,110.0,214.0,100.0,117.0,0.0,OK
+21533,Retro Spot Large Milk Jug,AY,"Review weekly, watch safety stock",38.0,100.0,214.0,82.0,112.0,0.0,OK
+21535,Red Retrospot Small Milk Jug,AY,"Review weekly, watch safety stock",60.0,215.0,445.0,257.0,0.0,0.0,OK
+22352,Lunch Box With Cutlery Retrospot,AX,"Automate reorders, review weekly",97.0,223.0,515.0,446.0,0.0,0.0,OK
+22041,"Record Frame 7"" Single Size",AX,"Automate reorders, review weekly",152.0,319.0,690.0,387.0,0.0,0.0,OK
+21704,Bag 250G Swirly Marbles,AX,"Automate reorders, review weekly",212.0,511.0,1290.0,863.0,0.0,0.0,OK
+22365,Doormat Respectable House,AZ,Planner checks each order,37.0,95.0,209.0,67.0,160.0,0.0,OK
+21430,Set/3 Red Gingham Rose Storage Box,AY,"Review weekly, watch safety stock",81.0,231.0,450.0,161.0,270.0,0.0,OK
+21094,Set/6 Red Spotty Paper Plates,AX,"Automate reorders, review weekly",192.0,716.0,1502.0,1501.0,0.0,0.0,OK
+21259,Victorian Sewing Box Small,AY,"Review weekly, watch safety stock",59.0,118.0,246.0,66.0,161.0,0.0,OK
+85014A,Black/Blue Polkadot Umbrella,AY,"Review weekly, watch safety stock",55.0,158.0,310.0,162.0,0.0,0.0,OK
+21889,Wooden Box Of Dominoes,AY,"Review weekly, watch safety stock",421.0,795.0,1587.0,930.0,0.0,0.0,OK
+22367,Childrens Apron Spaceboy Design,AX,"Automate reorders, review weekly",170.0,384.0,800.0,394.0,0.0,0.0,OK
+22468,Babushka Lights String Of 10,AY,"Review weekly, watch safety stock",31.0,171.0,268.0,191.0,0.0,0.0,OK

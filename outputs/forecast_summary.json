@@ -1,32 +1,32 @@
 {
-  "top_on_validation": "13-week average",
-  "best_ml": "ML (absolute error)",
-  "best_simple": "13-week average",
+  "top_on_validation": "ML blend",
+  "best_ml": "ML blend",
+  "best_simple": "Exponential smoothing (0.3)",
   "test_first_week": "2011-06-20",
   "test_last_week": "2011-11-28",
   "test_gain_vs": {
     "Same as last week": {
-      "error_reduction_pct": 36.19614397209375,
+      "error_reduction_pct": 33.558272432870865,
       "range_95": [
-        33.15767332556847,
-        39.00858825508338
+        30.84826562741824,
+        36.0627638779987
       ]
     },
     "4-week average": {
-      "error_reduction_pct": 13.593791254471654,
+      "error_reduction_pct": 8.662618437205062,
       "range_95": [
-        10.582597145014713,
-        16.43900501100518
+        5.791768719083107,
+        11.424656472475966
       ]
     },
-    "13-week average": {
-      "error_reduction_pct": 9.647408316022787,
+    "Exponential smoothing (0.3)": {
+      "error_reduction_pct": 5.473507903550656,
       "range_95": [
-        6.427746137815891,
-        13.023908300509575
+        2.7611210595098434,
+        8.295313469804354
       ]
     }
   },
-  "test_dates_ml_beats_simple": 18,
+  "test_dates_ml_beats_simple": 16,
   "test_dates": 21
 }

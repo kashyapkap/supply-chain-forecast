@@ -1,45 +1,49 @@
 # Demand forecasting and reorder planning
 
-Forecasts weekly sales for 200 products of a UK online gift retailer and turns the forecasts into a weekly order list.
+Works out the cheapest orders to place each week for 200 products of a UK online gift retailer, and tests the plan when deliveries run late.
 
-**Open `dashboard.html`** in any browser for the results, or **`analysis.ipynb`** for the full story.
+**Open `dashboard.html`** in any browser and move the sliders: the order list, stock and yearly cost recalculate. **`analysis.ipynb`** tells the full story.
 
 ## Results
 
-Tested on 24 weeks (June to December 2011) that were hidden while methods were chosen.
+Simulated on 24 weeks (June to December 2011) that were not used to tune anything. Costs are assumed: £5 per order line, 25% a year to hold stock, 50% margin.
 
-| Forecast method | Error on three-week totals |
-|---|---|
-| **ML forecast** (gradient-boosted trees) | **39.2%** |
-| 13-week average | 43.4% |
-| Same as last week | 61.5% |
+| Ordering rule | Yearly cost | Demand met | Order lines a year |
+|---|---|---|---|
+| Weekly top-up, fixed weeks of cover | £126K | 97.0% | 8,273 |
+| Monthly-size orders, fixed weeks of cover | £108K | 96.5% | 2,456 |
+| Weekly top-up, ML forecast (version 1) | £83K | 98.7% | 7,916 |
+| Cost-based, simple forecast | £58K | 99.1% | 2,139 |
+| **Cost-based, ML forecast** | **£56K** | **99.3%** | **2,154** |
 
-| Ordering rule, at 95% of demand met (simulated) | Average stock |
-|---|---|
-| Fixed weeks of cover | £321K |
-| 13-week average + safety stock | £263K |
-| **ML forecast + safety stock** | **£249K (22% less than fixed cover)** |
-
-Most of the stock saving comes from sizing safety stock per product. The ML forecast adds about 6% on top.
+- **32% lower cost than the best simpler rule.** Across 24 cost combinations the saving ranges from 5% to 56%. Each rule was tuned for its own lowest cost.
+- **Most of it comes from ordering less often.** ML instead of a simple forecast typically adds about 2%.
+- **Late deliveries:** when 30% of orders arrive one or two weeks late, planning for it cuts yearly cost by 16% compared with assuming two weeks every time.
+- **Forecast error** on three-week totals is 31.1%, against 32.9% for the best simple method and 46.8% for repeating last week.
+- **Range review:** 43% of all products sold are small, erratic sellers (class CZ) that bring in 3.5% of revenue.
 
 ## Limits
 
-- The data has no stock, lead-time or cost records. Stock results are **simulated**, assuming weekly orders, two-week delivery and lost sales when stock runs out. Stock is valued at selling price. The saving also holds for one- and three-week delivery.
-- On the validation weeks, the 13-week average was marginally ahead of ML (45.1% vs 45.4%). ML won on the later test weeks, so treat the gain as promising, not guaranteed.
-- Safety settings were matched to 95% after the fact, to compare rules at equal service.
-- After the first test run, two safeguards were added to fix a forecasting bug. They moved the test error by about 0.1 points.
-- One retailer, with only one earlier Christmas to learn from.
+- The data has no stock, lead-time, supplier or cost records. Everything about cost and stock is **simulated from assumptions**.
+- The cheapest plan holds more stock than version 1 (about £153K at cost, against £112K). If cash is tight, set a service level in the dashboard instead.
+- **Bulk orders are excluded** and should be planned separately. A bulk order is bigger than the product's average week and at least 50 units: 0.8% of orders, 18% of units.
+- The forecast still runs about 7% low on the test weeks, when sales were climbing towards Christmas.
+- The test weeks were also used to judge version 1, so they are no longer completely fresh.
+- One retailer, with only one earlier Christmas to learn from. Recorded sales can understate true demand.
 
 ## How it works
 
 | Step | File |
 |---|---|
 | Read the workbook | `src/load_raw.py` |
-| Clean and build weekly demand | `src/prepare.py` |
+| Clean, split out bulk orders, ABC-XYZ classes | `src/prepare.py` |
 | Forecast and compare methods | `src/forecast.py` |
-| Safety stock, orders and simulation | `src/inventory.py` |
-| Build the dashboard | `src/dashboard.py` |
+| Cost-based orders, compared with simpler rules | `src/inventory.py` |
+| Late deliveries and uncertain demand (Monte Carlo) | `src/uncertainty.py` |
+| Build the interactive dashboard | `src/dashboard.py` |
 | Automated checks | `tests/test_project.py` |
+
+**The ordering rule.** Order when stock falls to the reorder point: expected sales until the next delivery, plus safety stock. Order size is the economic order quantity, `sqrt(2 × yearly demand × order cost / yearly holding cost per unit)`. Safety stock is set where one more unit costs as much to hold as the lost sales it prevents.
 
 ## Run it yourself
 
@@ -51,11 +55,12 @@ python src/load_raw.py data/online_retail_ii.zip data/raw.parquet
 python src/prepare.py data/raw.parquet .
 python src/forecast.py .
 python src/inventory.py .
+python src/uncertainty.py .
 python src/dashboard.py .
 python -m unittest discover -s tests
 ```
 
-It takes about a minute.
+It takes about two minutes.
 
 ## Data credit
 

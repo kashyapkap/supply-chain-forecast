@@ -1,0 +1,25 @@
+order_cost,holding_rate,margin,cost_based,best_other_rule,best_other_cost,saving_vs_best_other_pct,saving_vs_version_1_pct,saving_from_ml_pct,fill_rate
+2,0.15,0.3,39361.375,"Weekly top-up, ML forecast (version 1)",50099.206,21.433,21.433,3.009,0.993
+2,0.15,0.5,36322.424,"Weekly top-up, ML forecast (version 1)",46717.256,22.251,22.251,-3.259,0.994
+2,0.25,0.3,56513.985,"Weekly top-up, ML forecast (version 1)",63897.072,11.555,11.555,1.974,0.991
+2,0.25,0.5,49375.068,"Weekly top-up, ML forecast (version 1)",60985.641,19.038,19.038,2.677,0.993
+2,0.35,0.3,72379.902,"Weekly top-up, ML forecast (version 1)",76448.377,5.322,5.322,1.74,0.989
+2,0.35,0.5,62224.245,"Weekly top-up, ML forecast (version 1)",72893.979,14.637,14.637,1.535,0.992
+5,0.15,0.3,46996.347,"Weekly top-up, ML forecast (version 1)",73959.778,36.457,36.457,0.281,0.992
+5,0.15,0.5,42077.526,"Weekly top-up, ML forecast (version 1)",70444.113,40.268,40.268,1.317,0.992
+5,0.25,0.3,64717.552,"Weekly top-up, ML forecast (version 1)",87779.929,26.273,26.273,1.516,0.992
+5,0.25,0.5,56396.292,"Weekly top-up, ML forecast (version 1)",83279.528,32.281,32.281,3.392,0.993
+5,0.35,0.3,80242.381,"Weekly top-up, ML forecast (version 1)",100375.806,20.058,20.058,2.334,0.99
+5,0.35,0.5,70859.081,"Weekly top-up, ML forecast (version 1)",96754.55,26.764,26.764,0.505,0.993
+10,0.15,0.3,55224.869,"Monthly-size orders, fixed weeks of cover",88893.95,37.876,51.441,2.533,0.992
+10,0.15,0.5,47491.063,"Monthly-size orders, fixed weeks of cover",107798.313,55.945,56.822,3.238,0.995
+10,0.25,0.3,73459.316,"Monthly-size orders, fixed weeks of cover",105681.627,30.49,42.423,4.894,0.992
+10,0.25,0.5,66319.518,"Monthly-size orders, fixed weeks of cover",119789.511,44.637,46.021,2.857,0.992
+10,0.35,0.3,92919.492,"Weekly top-up, ML forecast (version 1)",140254.854,33.75,33.75,0.732,0.988
+10,0.35,0.5,78964.231,"Monthly-size orders, fixed weeks of cover",131780.709,40.079,42.16,5.983,0.993
+20,0.15,0.3,66600.976,"Monthly-size orders, fixed weeks of cover",113457.759,41.299,65.28,1.531,0.993
+20,0.15,0.5,58352.706,"Monthly-size orders, fixed weeks of cover",132362.122,55.914,69.138,3.215,0.994
+20,0.25,0.3,90711.234,"Monthly-size orders, fixed weeks of cover",130245.437,30.354,56.691,2.564,0.992
+20,0.25,0.5,77622.956,"Monthly-size orders, fixed weeks of cover",144353.321,46.227,61.578,1.388,0.995
+20,0.35,0.3,109448.182,"Monthly-size orders, fixed weeks of cover",155054.936,29.413,50.254,2.702,0.988
+20,0.35,0.5,95124.468,"Monthly-size orders, fixed weeks of cover",156344.519,39.157,55.973,3.718,0.994

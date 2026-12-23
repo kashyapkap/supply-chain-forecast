@@ -1,4 +1,4 @@
-"""Clean raw transactions and build a weekly demand table (product x week).
+"""Clean raw transactions, split out bulk orders, classify products and build weekly demand.
 
 Usage: python prepare.py <raw.parquet> <project_dir>
 """
@@ -12,6 +12,7 @@ import pandas as pd
 VALIDATION_WEEKS = 12
 TEST_WEEKS = 24
 N_PRODUCTS = 200
+BULK_MIN_UNITS = 50
 CANCEL_WINDOW_DAYS = 7  # cancelled this fast = the order never became real demand
 
 
@@ -67,6 +68,38 @@ def weekly_demand(sales):
     return units, revenue
 
 
+def bulk_units(sales, units):
+    """Weekly units in bulk orders: one order bigger than the product's average week.
+
+    The average covers the 26 weeks BEFORE the order, so the rule could be applied live.
+    """
+    orders = sales.assign(week=sales.InvoiceDate.dt.normalize() - pd.to_timedelta(sales.InvoiceDate.dt.weekday, unit="D"))
+    orders = orders.groupby(["week", "StockCode", "Invoice"], as_index=False).Quantity.sum()
+    orders = orders[orders.week.isin(units.index)]
+    typical = units.shift(1).rolling(26, min_periods=8).mean().stack().rename("typical_week")
+    orders = orders.join(typical, on=["week", "StockCode"])
+    is_bulk = (orders.Quantity > orders.typical_week) & (orders.Quantity >= BULK_MIN_UNITS)
+    bulk = orders[is_bulk].pivot_table(index="week", columns="StockCode", values="Quantity", aggfunc="sum")
+    return bulk.reindex(index=units.index, columns=units.columns).fillna(0), int(is_bulk.sum()), len(orders)
+
+
+def classify(units, revenue):
+    """ABC by share of revenue, XYZ by how much sales vary between four-week periods.
+
+    units, revenue: the 52 weeks to classify on. Weekly data would label nearly
+    everything Z, because small products often sell nothing in a given week.
+    """
+    active = units.columns[units.sum() > 0]
+    value = revenue[active].sum().sort_values(ascending=False)
+    # Share of revenue earned by the products ranked above this one.
+    before = (value.cumsum() - value) / value.sum()
+    periods = units[value.index].groupby(np.arange(len(units)) // 4).sum()
+    cv = periods.std() / periods.mean()
+    return pd.DataFrame({"revenue": value.round(2), "variation": cv.round(3),
+                         "abc": np.where(before < 0.80, "A", np.where(before < 0.95, "B", "C")),
+                         "xyz": np.where(cv <= 0.5, "X", np.where(cv <= 1.0, "Y", "Z"))})
+
+
 def main(raw_path, project):
     project = Path(project)
     sales, log = clean(pd.read_parquet(raw_path))
@@ -80,19 +113,29 @@ def main(raw_path, project):
     names = sales.dropna(subset=["Description"]).groupby("StockCode").Description.agg(lambda s: s.mode().iat[0])
     price = past_r[chosen].iloc[-52:].sum() / past_u[chosen].iloc[-52:].sum()
 
+    bulk, n_bulk, n_orders = bulk_units(sales[sales.StockCode.isin(chosen)], units[chosen])
     units[chosen].to_parquet(project / "data/weekly_units.parquet")
+    bulk.to_parquet(project / "data/weekly_bulk.parquet")
+    classes = classify(units.iloc[-52:], revenue.iloc[-52:])
+    classes.insert(0, "description", names.reindex(classes.index).str.title().str.split().str.join(" "))
+    classes.to_csv(project / "outputs/abc_xyz_all_products.csv", index_label="StockCode")
+    # For judging the test period: classes as they stood before it began.
+    before_test = classify(units.iloc[-TEST_WEEKS - 52:-TEST_WEEKS], revenue.iloc[-TEST_WEEKS - 52:-TEST_WEEKS])
+    before_test.reindex(chosen)[["abc", "xyz"]].to_csv(project / "data/classes_before_test.csv", index_label="StockCode")
     pd.DataFrame({"description": names.reindex(chosen).str.title(), "avg_price": price.round(2)}).to_csv(
         project / "data/products.csv", index_label="StockCode")
     log.update(
         weeks=len(units), first_week=str(units.index[0].date()), last_week=str(units.index[-1].date()),
         products_total=units.shape[1], products_established=int(established.sum()), products_modelled=len(chosen),
         revenue_share_of_modelled=float(past_r[chosen].iloc[-52:].sum().sum() / past_r.iloc[-52:].sum().sum()),
+        bulk_orders=n_bulk, bulk_share_of_orders=n_bulk / n_orders,
+        bulk_share_of_units=float(bulk.sum().sum() / units[chosen].sum().sum()),
         modelled_products_with_no_sales_in_last_8_weeks=int((units[chosen].iloc[-8:].sum() == 0).sum()),
     )
     (project / "outputs/data_quality.json").write_text(json.dumps(log, indent=2))
     print(json.dumps(log, indent=2))
-    total = units[chosen].sum(axis=1)
-    print(total.astype(int).to_string())
+    print(pd.crosstab(classes.abc, classes.xyz))
+    print((100 * classes.pivot_table(index="abc", columns="xyz", values="revenue", aggfunc="sum") / classes.revenue.sum()).round(1))
 
 
 if __name__ == "__main__":
