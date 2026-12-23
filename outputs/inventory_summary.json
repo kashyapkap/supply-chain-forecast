@@ -1,0 +1,9 @@
+{
+  "safety_factor": 2.1940920763022738,
+  "lead_weeks": 2,
+  "simulated_weeks": 21,
+  "fill_rate": 0.9500236704367306,
+  "stockout_rate": 0.04711133151500124,
+  "avg_stock_units": 101905.52380952382,
+  "avg_stock_value": 248796.3019047619
+}

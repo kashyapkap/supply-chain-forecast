@@ -1,0 +1,18 @@
+{
+  "raw_rows": 1067371,
+  "overlap_rows_removed": 22523,
+  "non_product_rows_removed": 5992,
+  "non_sale_rows_removed": 5938,
+  "exact_repeat_lines_kept": 11733,
+  "quickly_cancelled_orders_removed": 2529,
+  "units_in_quickly_cancelled_orders": 246726,
+  "clean_sales_rows": 1012416,
+  "weeks": 104,
+  "first_week": "2009-12-07",
+  "last_week": "2011-11-28",
+  "products_total": 4701,
+  "products_established": 952,
+  "products_modelled": 200,
+  "revenue_share_of_modelled": 0.41519944528628017,
+  "modelled_products_with_no_sales_in_last_8_weeks": 4
+}

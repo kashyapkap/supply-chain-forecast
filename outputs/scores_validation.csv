@@ -1,0 +1,12 @@
+method,weekly_error_pct,three_week_error_pct,bias_pct
+13-week average,60.95,45.1,-8.49
+ML (absolute error),60.21,45.44,-16.39
+ML blend,61.84,45.85,-6.69
+Exponential smoothing (0.2),62.5,46.61,-2.58
+Exponential smoothing (0.1),64.99,48.02,1.39
+ML (Poisson),65.06,48.17,3.0
+Exponential smoothing (0.3),63.77,48.24,-1.22
+13-week average + season,66.63,48.95,4.5
+4-week average,66.47,51.65,-0.3
+Same week last year,89.36,62.94,14.59
+Same as last week,76.73,63.75,1.36

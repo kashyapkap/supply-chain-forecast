@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Large raw download: see README for the link
+data/*.zip
+data/raw.parquet

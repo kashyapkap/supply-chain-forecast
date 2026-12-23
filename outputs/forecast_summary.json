@@ -1,0 +1,32 @@
+{
+  "top_on_validation": "13-week average",
+  "best_ml": "ML (absolute error)",
+  "best_simple": "13-week average",
+  "test_first_week": "2011-06-20",
+  "test_last_week": "2011-11-28",
+  "test_gain_vs": {
+    "Same as last week": {
+      "error_reduction_pct": 36.19614397209375,
+      "range_95": [
+        33.15767332556847,
+        39.00858825508338
+      ]
+    },
+    "4-week average": {
+      "error_reduction_pct": 13.593791254471654,
+      "range_95": [
+        10.582597145014713,
+        16.43900501100518
+      ]
+    },
+    "13-week average": {
+      "error_reduction_pct": 9.647408316022787,
+      "range_95": [
+        6.427746137815891,
+        13.023908300509575
+      ]
+    }
+  },
+  "test_dates_ml_beats_simple": 18,
+  "test_dates": 21
+}
